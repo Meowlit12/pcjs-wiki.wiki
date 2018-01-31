@@ -12,4 +12,4 @@ The bundled web server is not strictly required. Any web server (Node, Apache, N
 In fact, you can run PCjs simulations without a web server at all, using the "file:" protocol instead of "http:". However, most of the machine configurations require additional resource files (ROMs, disk images, etc), which are included in the project, but unless all the resource files are moved into a single directory (as they are in these Examples), your browser will probably be unable to load all of them, due to security restrictions. Using the bundled web server is the preferred solution.
 
 The project includes a large selection of disk images from various archival sites for you to test on various
-configurations. Or you can use your own to test compatibility with.  
+configurations. Or you can use your own to test compatibility with pcjs.  
