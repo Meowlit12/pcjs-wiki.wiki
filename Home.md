@@ -4,19 +4,19 @@ Welcome to PCjs, home of PCx86, the original IBM PC simulation that runs in your
 
 **PCx86**, an x86-based emulator of the IBM PC and PC-compatibles.
 
-Currently Supports these graphics modes
+Currently Supports these graphics modes (graphics cards? video cards? hmm...)
 
-MDA
-CGA
-EGA
+MDA,
+CGA,
+EGA,
 VGA 
 
 Currently Supports these CPUs
 
-8086
-8088
-186
-286
+8086,
+8088,
+186,
+286,
 386
 
 **PC8080**, an 8080 machine emulator (see Space Invaders and the VT100 Terminal).
