@@ -3,10 +3,15 @@ Welcome to the pcjs wiki!
 Welcome to PCjs, home of PCx86, the original IBM PC simulation that runs in your web browser. It is one of several JavaScript Machines in the PCjs Project, an open-source project that includes:
 
 **PCx86**, an x86-based emulator of the IBM PC and PC-compatibles.
+
 **PC8080**, an 8080 machine emulator (see Space Invaders and the VT100 Terminal).
+
 **C1Pjs**, an emulation of the 6502-based Ohio Scientific Challenger 1P.
+
 **PDPjs**, a set of machine emulation modules supporting the DEC PDP-10 and PDP-11.
+
 **PCjs Devices**, for much simpler machines like the TI-57 Calculator, the Game of Life, and Lite-Brite.
+
 All PCjs machine simulations are written entirely in JavaScript. No Flash, Java or other plugins are required. Supported browsers include modern versions of Chrome, Safari, Firefox, Internet Explorer (v9.0 and up), Edge, and assorted mobile browsers.
 
 PCx86 has steadily evolved to support more classic x86-based machines, including the IBM PC XT, the 80286-based IBM PC AT, and the 80386-based COMPAQ DeskPro 386. PCx86 fully supports the original machine ROMs, video cards, etc, and all machines run at their original speeds.
