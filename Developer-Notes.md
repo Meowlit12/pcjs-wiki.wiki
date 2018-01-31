@@ -2,15 +2,15 @@ The PCjs repository on GitHub contains everything needed to run PCjs computer si
 
 The project includes:
 
-A simple Node-based web server (server.js)
+A simple Node-based web server. (server.js)
 
-Custom Node modules used by the web server (HTMLOut, MarkOut, DiskDump, FileDump)
+Custom Node modules used by the web server. (HTMLOut, MarkOut, DiskDump, FileDump)
 
-A variety of IBM PC and C1P configuration and resource files (see /apps, /devices and /disks)
+A variety of IBM PC and C1P configuration and resource files. (see /apps, /devices and /disks)
 
-The PCx86, PC8080, and C1Pjs client applications, along with "compiled" versions
+The PCx86, PC8080, and C1Pjs client applications, along with "compiled" versions.
 
-A smattering of PCx86 and C1Pjs documentation, along with blog posts, related publications and more
+A smattering of PCx86 and C1Pjs documentation, along with blog posts, related publications and more.
 
 The bundled web server is not strictly required. Any web server (Node, Apache, Nginx, etc) that can serve the necessary JavaScript files to your browser will work. However, instructions for doing that are beyond the scope of this introduction.
 
