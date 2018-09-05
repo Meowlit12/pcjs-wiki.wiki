@@ -5,6 +5,7 @@ Welcome to PCjs, home of PCx86, the original IBM PC simulation that runs in your
 **PCx86**, an x86-based emulator of the IBM PC and PC-compatibles.
 
 Currently Supports these graphics modes
+
 MDA,
 CGA,
 EGA,
